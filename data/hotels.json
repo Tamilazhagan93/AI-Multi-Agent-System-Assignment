@@ -1,0 +1,121 @@
+{
+ "note": "Mock hotel inventory \u2014 price_per_night is per room, INR.",
+ "hotels": [
+  {
+   "hotel_id": "H-CAL-01",
+   "name": "Calangute Bay Resort",
+   "city": "Goa",
+   "area": "Calangute",
+   "rating": 4.4,
+   "price_per_night": 6500,
+   "max_guests_per_room": 2,
+   "amenities": [
+    "pool",
+    "breakfast",
+    "beach access"
+   ],
+   "sold_out_dates": []
+  },
+  {
+   "hotel_id": "H-CAL-02",
+   "name": "Sea Breeze Inn",
+   "city": "Goa",
+   "area": "Calangute",
+   "rating": 4.0,
+   "price_per_night": 3800,
+   "max_guests_per_room": 2,
+   "amenities": [
+    "breakfast",
+    "wifi"
+   ],
+   "sold_out_dates": []
+  },
+  {
+   "hotel_id": "H-CAL-03",
+   "name": "Calangute Backpackers Stay",
+   "city": "Goa",
+   "area": "Calangute",
+   "rating": 3.6,
+   "price_per_night": 1900,
+   "max_guests_per_room": 2,
+   "amenities": [
+    "wifi"
+   ],
+   "sold_out_dates": []
+  },
+  {
+   "hotel_id": "H-CAL-04",
+   "name": "The Grand Calangute",
+   "city": "Goa",
+   "area": "Calangute",
+   "rating": 4.7,
+   "price_per_night": 9800,
+   "max_guests_per_room": 2,
+   "amenities": [
+    "pool",
+    "spa",
+    "breakfast",
+    "beach access"
+   ],
+   "sold_out_dates": [
+    "2027-01-16"
+   ]
+  },
+  {
+   "hotel_id": "H-BAG-01",
+   "name": "Baga Sands Hotel",
+   "city": "Goa",
+   "area": "Baga",
+   "rating": 4.2,
+   "price_per_night": 4200,
+   "max_guests_per_room": 3,
+   "amenities": [
+    "pool",
+    "wifi"
+   ],
+   "sold_out_dates": []
+  },
+  {
+   "hotel_id": "H-CAN-01",
+   "name": "Candolim Palms",
+   "city": "Goa",
+   "area": "Candolim",
+   "rating": 4.3,
+   "price_per_night": 5200,
+   "max_guests_per_room": 2,
+   "amenities": [
+    "pool",
+    "breakfast"
+   ],
+   "sold_out_dates": []
+  },
+  {
+   "hotel_id": "H-PNJ-01",
+   "name": "Panjim Heritage Inn",
+   "city": "Goa",
+   "area": "Panaji",
+   "rating": 4.1,
+   "price_per_night": 3100,
+   "max_guests_per_room": 2,
+   "amenities": [
+    "breakfast",
+    "wifi"
+   ],
+   "sold_out_dates": []
+  },
+  {
+   "hotel_id": "H-COL-01",
+   "name": "Colva Shores",
+   "city": "Goa",
+   "area": "Colva",
+   "rating": 3.9,
+   "price_per_night": 2800,
+   "max_guests_per_room": 3,
+   "amenities": [
+    "wifi",
+    "beach access"
+   ],
+   "sold_out_dates": []
+  }
+ ]
+}

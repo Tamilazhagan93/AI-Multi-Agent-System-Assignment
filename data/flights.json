@@ -1,0 +1,263 @@
+{
+ "note": "Mock daily schedules \u2014 prices are per person, one way, INR. Every flight runs daily.",
+ "airports": {
+  "chennai": "MAA",
+  "maa": "MAA",
+  "bengaluru": "BLR",
+  "bangalore": "BLR",
+  "blr": "BLR",
+  "mumbai": "BOM",
+  "bombay": "BOM",
+  "bom": "BOM",
+  "delhi": "DEL",
+  "new delhi": "DEL",
+  "del": "DEL",
+  "hyderabad": "HYD",
+  "hyd": "HYD",
+  "goa": "GOI",
+  "goi": "GOI",
+  "dabolim": "GOI"
+ },
+ "schedules": [
+  {
+   "flight_no": "6E-511",
+   "airline": "IndiGo",
+   "origin": "MAA",
+   "destination": "GOI",
+   "depart": "06:10",
+   "arrive": "07:40",
+   "price": 4850,
+   "stops": 0
+  },
+  {
+   "flight_no": "AI-2841",
+   "airline": "Air India Express",
+   "origin": "MAA",
+   "destination": "GOI",
+   "depart": "08:35",
+   "arrive": "10:05",
+   "price": 4200,
+   "stops": 0
+  },
+  {
+   "flight_no": "SG-3121",
+   "airline": "SpiceJet",
+   "origin": "MAA",
+   "destination": "GOI",
+   "depart": "11:20",
+   "arrive": "12:55",
+   "price": 5400,
+   "stops": 0
+  },
+  {
+   "flight_no": "6E-6732",
+   "airline": "IndiGo",
+   "origin": "MAA",
+   "destination": "GOI",
+   "depart": "14:45",
+   "arrive": "16:20",
+   "price": 3650,
+   "stops": 0
+  },
+  {
+   "flight_no": "QP-1323",
+   "airline": "Akasa Air",
+   "origin": "MAA",
+   "destination": "GOI",
+   "depart": "22:30",
+   "arrive": "00:05",
+   "price": 3100,
+   "stops": 0
+  },
+  {
+   "flight_no": "6E-512",
+   "airline": "IndiGo",
+   "origin": "GOI",
+   "destination": "MAA",
+   "depart": "07:05",
+   "arrive": "08:35",
+   "price": 5100,
+   "stops": 0
+  },
+  {
+   "flight_no": "QP-1324",
+   "airline": "Akasa Air",
+   "origin": "GOI",
+   "destination": "MAA",
+   "depart": "09:40",
+   "arrive": "11:10",
+   "price": 4500,
+   "stops": 0
+  },
+  {
+   "flight_no": "AI-2842",
+   "airline": "Air India Express",
+   "origin": "GOI",
+   "destination": "MAA",
+   "depart": "13:15",
+   "arrive": "14:50",
+   "price": 3900,
+   "stops": 0
+  },
+  {
+   "flight_no": "6E-6733",
+   "airline": "IndiGo",
+   "origin": "GOI",
+   "destination": "MAA",
+   "depart": "18:20",
+   "arrive": "19:55",
+   "price": 3300,
+   "stops": 0
+  },
+  {
+   "flight_no": "SG-3122",
+   "airline": "SpiceJet",
+   "origin": "GOI",
+   "destination": "MAA",
+   "depart": "21:50",
+   "arrive": "23:25",
+   "price": 4050,
+   "stops": 0
+  },
+  {
+   "flight_no": "6E-201",
+   "airline": "IndiGo",
+   "origin": "BLR",
+   "destination": "GOI",
+   "depart": "07:15",
+   "arrive": "08:20",
+   "price": 3200,
+   "stops": 0
+  },
+  {
+   "flight_no": "QP-1101",
+   "airline": "Akasa Air",
+   "origin": "BLR",
+   "destination": "GOI",
+   "depart": "16:40",
+   "arrive": "17:45",
+   "price": 2750,
+   "stops": 0
+  },
+  {
+   "flight_no": "6E-202",
+   "airline": "IndiGo",
+   "origin": "GOI",
+   "destination": "BLR",
+   "depart": "09:00",
+   "arrive": "10:05",
+   "price": 3350,
+   "stops": 0
+  },
+  {
+   "flight_no": "QP-1102",
+   "airline": "Akasa Air",
+   "origin": "GOI",
+   "destination": "BLR",
+   "depart": "19:30",
+   "arrive": "20:35",
+   "price": 2900,
+   "stops": 0
+  },
+  {
+   "flight_no": "AI-661",
+   "airline": "Air India",
+   "origin": "BOM",
+   "destination": "GOI",
+   "depart": "06:50",
+   "arrive": "08:00",
+   "price": 3600,
+   "stops": 0
+  },
+  {
+   "flight_no": "6E-5381",
+   "airline": "IndiGo",
+   "origin": "BOM",
+   "destination": "GOI",
+   "depart": "13:05",
+   "arrive": "14:15",
+   "price": 2950,
+   "stops": 0
+  },
+  {
+   "flight_no": "AI-662",
+   "airline": "Air India",
+   "origin": "GOI",
+   "destination": "BOM",
+   "depart": "08:45",
+   "arrive": "09:55",
+   "price": 3700,
+   "stops": 0
+  },
+  {
+   "flight_no": "6E-5382",
+   "airline": "IndiGo",
+   "origin": "GOI",
+   "destination": "BOM",
+   "depart": "20:10",
+   "arrive": "21:20",
+   "price": 3050,
+   "stops": 0
+  },
+  {
+   "flight_no": "6E-2041",
+   "airline": "IndiGo",
+   "origin": "DEL",
+   "destination": "GOI",
+   "depart": "05:55",
+   "arrive": "08:30",
+   "price": 6900,
+   "stops": 0
+  },
+  {
+   "flight_no": "AI-881",
+   "airline": "Air India",
+   "origin": "DEL",
+   "destination": "GOI",
+   "depart": "12:30",
+   "arrive": "15:05",
+   "price": 6200,
+   "stops": 0
+  },
+  {
+   "flight_no": "6E-2042",
+   "airline": "IndiGo",
+   "origin": "GOI",
+   "destination": "DEL",
+   "depart": "09:15",
+   "arrive": "11:50",
+   "price": 7100,
+   "stops": 0
+  },
+  {
+   "flight_no": "AI-882",
+   "airline": "Air India",
+   "origin": "GOI",
+   "destination": "DEL",
+   "depart": "16:00",
+   "arrive": "18:35",
+   "price": 6400,
+   "stops": 0
+  },
+  {
+   "flight_no": "6E-731",
+   "airline": "IndiGo",
+   "origin": "HYD",
+   "destination": "GOI",
+   "depart": "10:10",
+   "arrive": "11:25",
+   "price": 3900,
+   "stops": 0
+  },
+  {
+   "flight_no": "6E-732",
+   "airline": "IndiGo",
+   "origin": "GOI",
+   "destination": "HYD",
+   "depart": "12:05",
+   "arrive": "13:20",
+   "price": 4000,
+   "stops": 0
+  }
+ ]
+}
